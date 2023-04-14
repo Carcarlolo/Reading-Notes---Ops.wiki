@@ -17,16 +17,22 @@ How does the SSH protocol work?
 A: The ssh client connects with the ssh server. All the initial set up(drives the connection) is done via the client. (Client drives the connection setup process) It uses public key information to verify identification of the SSH server. (I assume they are talking about the mac address and IP address) after that, the ssh does a fantastic job of making sure all communication is encrypted between both the client and the server. This makes their conversation private and it also ensures "the integrity" of the data that is exchanged between the client and server.
 
 How is the data kept safe when transmitted between the SSH client and server?
-Data is kept safe via encryption of the entire ssh process after identity has been verified.
+
+A: Data is kept safe via encryption of the entire ssh process after identity has been verified.
 
 What is SFTP?
-Secure File transfer protocol - It provides an interface to transfer files, except its inside an encrypted secure shell(SSH) connection
+
+A: Secure File transfer protocol - It provides an interface to transfer files, except its inside an encrypted secure shell(SSH) connection
 
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 What is Windows Remote Desktop Connection?
-The Windows Remote Desktop Connection tool lets a user connect to a remote Windows PC, or a windows server over the internet, giving them full access to everything. 
+
+A:The Windows Remote Desktop Connection tool lets a user connect to a remote Windows PC, or a windows server over the internet, giving them full access to everything. 
+
 What is RDP?
-Remote Desktop Protocol - it allows users to see and use a windows computer in another area. You share keyboard, mouse movements. Lets you use the computer as if you were present with the computer.
+
+A:Remote Desktop Protocol - it allows users to see and use a windows computer in another area. You share keyboard, mouse movements. Lets you use the computer as if you were present with the computer.
+
 What is the RDP port number? 
 **A : 3389 is the port number to RDP.**
