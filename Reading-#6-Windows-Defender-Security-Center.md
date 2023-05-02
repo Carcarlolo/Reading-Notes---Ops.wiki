@@ -1,0 +1,7 @@
+https://www.thewindowsclub.com/windows-defender-security-center
+
+Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
+A: As we are in the cyber security track. It would be very important to understand the tools that windows has at its disposal to deal with bad actors. These tools are under settings or "control panel"
+
+If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
+A: Windows defender security center usually has a little icon in your task bar to let you know that it is active. (Its of a small white shield divided into fours. The windows stock anti virus setting are in the Virus and threat protection portion(which also contains threat history, and will allow you to launch any 3rd party apps) the controlled folder access tab is also here to enable an extra barrier against ransomware. Device performance and health monitors drivers, battery life and storage capacity also windows updates. Also has a troubleshooter function that can be activated to solve a potential issue (like drivers.) Firewall and network protection has options to configure those items. Info on local networks is here as well. (Should also look at the related Network and sharing center" control panel. Family options has parental controls. Manage purchasing items online and stop some online actives for kids.
